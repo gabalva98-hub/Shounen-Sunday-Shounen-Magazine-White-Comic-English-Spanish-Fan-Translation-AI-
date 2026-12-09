@@ -66,9 +66,9 @@ SHA-256 de la ROM original:
 93568331a5a336d4c210a97fb5dc4233f51a181d405e95b9ef96080a65350380
 ```
 
-Durante el desarrollo, se comprobaron ambas traducciones en **melonDS 1.1** y **Twilight Menu++(3DS)**. El parcheador de la versión candidata también superó pruebas automatizadas de aplicación en ambos idiomas, incluyendo entradas ZIP y NDS, verificación de la ROM original, rechazo de archivos incompatibles y comparación byte por byte con ROM reconstruidas de manera independiente.
+Durante el desarrollo, se comprobaron ambas traducciones en **melonDS 1.1** y **Twilight Menu++(3DS)**. El parcheador también superó pruebas automatizadas de aplicación en ambos idiomas, incluyendo entradas ZIP y NDS, verificación de la ROM original, rechazo de archivos incompatibles y comparación byte por byte con ROM reconstruidas de manera independiente.
 
-Estas comprobaciones no sustituyen una revisión completa de la jugabilidad. El banner traducido de la última candidata, todas las escenas y variantes de combate revisadas, y el funcionamiento completo del parcheador en navegadores reales de computadora y dispositivos móviles todavía requieren verificación durante el uso. No se garantiza la compatibilidad con todos los emuladores, flashcarts, lanzadores o configuraciones de consolas Nintendo DS reales.
+Estas comprobaciones no sustituyen una revisión completa de la jugabilidad. El banner traducido, todas las escenas y variantes de combate revisadas, y el funcionamiento completo del parcheador en navegadores reales de computadora y dispositivos móviles todavía requieren verificación durante el uso. No se garantiza la compatibilidad con todos los emuladores, flashcarts, lanzadores o configuraciones de consolas Nintendo DS reales.
 
 ## Limitaciones conocidas y reportes de errores
 
