@@ -2,12 +2,14 @@
 
 [English](README.md)
 
-Una traducción de fans, gratuita y no oficial, al inglés y al español latinoamericano de **Shounen Sunday & Shounen Magazine — White Comic** para **Nintendo DS**, presentada por **Gyasuke & Wakabayashy Workshop**.
+Una traducción de fans, gratuita y no oficial, al inglés y al español latinoamericano de **Shounen Sunday & Shounen Magazine — White Comic** para **Nintendo DS**, presentada por **Gyasuke**.
+
+**Proyecto asistido por IA:** Este proyecto utiliza inteligencia artificial (IA) en la traducción, la revisión editorial y terminológica, el romhacking y el desarrollo de herramientas. El uso de IA se declara por transparencia. La traducción continúa en revisión, y las pruebas y los reportes de la comunidad ayudan a identificar y corregir errores.
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión**. El juego no está incluido: debes proporcionar tu propia copia del juego japonés original.
 
-**Versión:** 0.7.0  
-**Lanzamiento:** Primera versión pública  
+**Versión:** 0.7.1  
+**Lanzamiento:** Actualización pública de mantenimiento  
 **Edición compatible:** Versión japonesa original de Nintendo DS — **BM3J**  
 **Idiomas de la traducción:** Inglés y español latinoamericano  
 **Idiomas de la interfaz del parcheador:** Inglés y español, independientes del idioma seleccionado para el juego.
@@ -44,6 +46,12 @@ El botón A simula un toque en el centro de la pantalla táctil. Su comportamien
 
 **Los combates y los menús siguen utilizando principalmente la pantalla táctil**, tal como en el juego original. Los botones añadidos no sustituyen la interfaz táctil original ni permiten controlar todos los menús mediante botones.
 
+## Novedades de 0.7.1
+
+- Se redibujaron los caracteres `0`, `8`, `H`, `F` y `7` en los modos de fuente de 8, 12 y 16 píxeles para mejorar la legibilidad, especialmente en pantallas pequeñas.
+- La traducción, los controles físicos y el formato de las partidas no cambian.
+- El ajuste de fuente superó las comprobaciones binarias; falta confirmar su apariencia en el emulador afectado.
+
 ## Instalación
 
 1. Haz una copia de seguridad del juego original y de tus partidas guardadas.
@@ -66,13 +74,13 @@ SHA-256 de la ROM original:
 93568331a5a336d4c210a97fb5dc4233f51a181d405e95b9ef96080a65350380
 ```
 
-Durante el desarrollo, se comprobaron ambas traducciones en **melonDS 1.1** y **Twilight Menu++(3DS)**. El parcheador también superó pruebas automatizadas de aplicación en ambos idiomas, incluyendo entradas ZIP y NDS, verificación de la ROM original, rechazo de archivos incompatibles y comparación byte por byte con ROM reconstruidas de manera independiente.
+Durante el desarrollo, se comprobaron ambas traducciones en **melonDS 1.1** y llegaron a la pantalla de título. La compilación anterior del parcheador también superó pruebas automatizadas de aplicación en ambos idiomas, incluyendo entradas ZIP y NDS, verificación de la ROM original, rechazo de archivos incompatibles y comparación byte por byte con ROM reconstruidas de manera independiente.
 
 Estas comprobaciones no sustituyen una revisión completa de la jugabilidad. El banner traducido, todas las escenas y variantes de combate revisadas, y el funcionamiento completo del parcheador en navegadores reales de computadora y dispositivos móviles todavía requieren verificación durante el uso. No se garantiza la compatibilidad con todos los emuladores, flashcarts, lanzadores o configuraciones de consolas Nintendo DS reales.
 
 ## Limitaciones conocidas y reportes de errores
 
-- Esta es la primera versión pública de una traducción de fans que continúa en revisión. Es posible encontrar errores de traducción, inconsistencias terminológicas, textos cortados, problemas de alineación o gráficos y textos sin traducir.
+- Esta es una traducción de fans pública que continúa en revisión. Es posible encontrar errores de traducción, inconsistencias terminológicas, textos cortados, problemas de alineación o gráficos y textos sin traducir.
 - Algunos registros japoneses se conservan porque contienen identificadores internos, referencias de eventos u otros datos del motor. Todavía no se ha confirmado si un pequeño número de rótulos de mapa aparece durante la jugabilidad normal.
 - Algunos cambios de texto en tutoriales y combates superaron las comprobaciones estructurales, pero todavía requieren verificación en su contexto real dentro del juego.
 - Los controles físicos están destinados a la exploración y los diálogos; no sustituyen los controles táctiles en los combates y menús.
@@ -83,7 +91,7 @@ Al reportar un problema, incluye la versión del parche, el idioma seleccionado,
 
 ## Créditos
 
-**Traducción de fans, romhacking, localización gráfica, implementación de controles físicos, desarrollo del parcheador y presentación del proyecto:** Gyasuke & Wakabayashy Workshop.
+**Traducción de fans, romhacking, localización gráfica, implementación de controles físicos, desarrollo del parcheador y presentación del proyecto:** Gyasuke.
 
 Gracias a todas las personas que ayudan a probar la traducción y reportar problemas.
 

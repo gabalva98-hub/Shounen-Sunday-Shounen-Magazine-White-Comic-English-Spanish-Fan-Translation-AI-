@@ -2,12 +2,14 @@
 
 [Español](README_ES.md)
 
-An unofficial, free English and Latin American Spanish fan translation of **Shounen Sunday & Shounen Magazine — White Comic** for **Nintendo DS**, presented by **Gyasuke & Wakabayashy Workshop**.
+An unofficial, free English and Latin American Spanish fan translation of **Shounen Sunday & Shounen Magazine — White Comic** for **Nintendo DS**, presented by **Gyasuke**.
+
+**AI-assisted project:** This project makes use of artificial intelligence (AI) in translation, editorial and terminology review, ROM hacking, and tool development. The use of AI is disclosed for transparency. The translation remains under review, and community testing and feedback help identify and correct errors.
 
 The translation is distributed through an **offline HTML patcher**. The game is not included: you must provide your own original Japanese game dump.
 
-**Version:** 0.7.0  
-**Release:** First public version  
+**Version:** 0.7.1  
+**Release:** Public maintenance update  
 **Supported edition:** Original Japanese Nintendo DS release — **BM3J**  
 **Translation languages:** English and Latin American Spanish  
 **Patcher interface languages:** English and Spanish, independent of the selected game language.
@@ -44,6 +46,12 @@ The A button simulates a tap at the center of the touchscreen. Its behavior ther
 
 **Combat and menus remain primarily touchscreen-based**, as in the original game. The added buttons do not replace the original touch interface or turn every menu into a button-controlled menu.
 
+## What's new in 0.7.1
+
+- Revised the `0`, `8`, `H`, `F` and `7` glyphs in the 8-, 12- and 16-pixel font modes to improve readability, especially at small display sizes.
+- The translation, physical controls and save format are unchanged.
+- The font update has passed binary checks; its appearance in the affected emulator still needs confirmation.
+
 ## Installation
 
 1. Back up your original game and save data.
@@ -66,13 +74,13 @@ Original ROM SHA-256:
 93568331a5a336d4c210a97fb5dc4233f51a181d405e95b9ef96080a65350380
 ```
 
-During development, both language builds were checked in **melonDS 1.1** and **Twilight Menu++(3DS)**. The patcher also passed automated application tests in both languages, including ZIP and NDS input, original-ROM validation, rejection of incompatible input, and byte-for-byte comparison with independently reconstructed ROMs.
+During development, both language builds were checked in **melonDS 1.1** and reached the title screen. The previous patcher build also passed automated application tests in both languages, including ZIP and NDS input, original-ROM validation, rejection of incompatible input, and byte-for-byte comparison with independently reconstructed ROMs.
 
-These checks do not replace a complete gameplay review. The latest patch translated banner, all revised scenes and combat variations, and the complete patcher workflow in real desktop and mobile browsers still require in-use verification. Compatibility with every emulator, flashcart, loader, or real Nintendo DS setup is not guaranteed.
+These checks do not replace a complete gameplay review. The translated banner, all revised scenes and combat variations, and the complete patcher workflow in real desktop and mobile browsers still require in-use verification. Compatibility with every emulator, flashcart, loader, or real Nintendo DS setup is not guaranteed.
 
 ## Known limitations and bug reports
 
-- This is the first public release of an ongoing fan translation. Translation errors, inconsistent terminology, clipped text, alignment issues, or untranslated graphics and text may remain.
+- This is an ongoing public fan translation. Translation errors, inconsistent terminology, clipped text, alignment issues, or untranslated graphics and text may remain.
 - Some Japanese records are retained because they contain internal identifiers, event references, or other engine data. A small number of map labels have not yet been confirmed as visible in normal gameplay.
 - Some tutorial and combat text changes have passed structural checks but still require verification in their actual gameplay context.
 - Physical controls are intended for exploration and dialogue; they do not replace touchscreen controls in combat and menus.
@@ -83,7 +91,7 @@ When reporting a problem, include the patch version, selected language, emulator
 
 ## Credits
 
-**Fan translation, ROM hacking, graphics localization, physical-control implementation, patcher development, and project presentation:** Gyasuke & Wakabayashy Workshop.
+**Fan translation, ROM hacking, graphics localization, physical-control implementation, patcher development, and project presentation:** Gyasuke.
 
 Thank you to everyone who helps test the translation and report issues.
 
