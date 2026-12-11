@@ -91,7 +91,7 @@ When reporting a problem, include the patch version, selected language, emulator
 
 ## Credits
 
-**Fan translation, ROM hacking, graphics localization, physical-control implementation, patcher development, and project presentation:** Gyasuke.
+**Project presentation and coordination:** Gyasuke.
 
 Thank you to everyone who helps test the translation and report issues.
 
