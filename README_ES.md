@@ -8,6 +8,8 @@ Traducción de fans no oficial y gratuita al inglés y al español latinoamerica
 
 La traducción se distribuye mediante un **parcheador HTML sin conexión**. No se incluye el juego: debes proporcionar tu propia copia extraída del juego japonés original.
 
+**IMPORTANTE — Compatibilidad del navegador:** El parcheador HTML puede no funcionar correctamente en algunos navegadores, como **Brave**. Para evitar problemas durante la aplicación del parche, se recomienda expresamente usar la versión más reciente de **Microsoft Edge o Google Chrome**.
+
 **Versión:** 0.7.1  
 **Lanzamiento:** actualización pública de mantenimiento  
 **Edición compatible:** edición japonesa original de Nintendo DS — **BM3J**  
