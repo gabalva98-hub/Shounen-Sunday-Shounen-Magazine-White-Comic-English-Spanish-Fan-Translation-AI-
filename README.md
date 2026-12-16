@@ -1,5 +1,7 @@
 # Shounen Sunday & Shounen Magazine — White Comic | English & Spanish Fan Translation
 
+[Release 0.7.1](https://github.com/gabalva98-hub/Shounen-Sunday-Shounen-Magazine-White-Comic-English-Spanish-Fan-Translation-AI-/releases/tag/0.7.1) · [All project updates](https://github.com/gabalva98-hub/My-projects-status)
+
 [Español](README_ES.md)
 
 An unofficial, free English and Latin American Spanish fan translation of **Shounen Sunday & Shounen Magazine — White Comic** for **Nintendo DS**, presented by **Gyasuke**.
