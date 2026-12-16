@@ -20,6 +20,17 @@ La traducción se distribuye mediante un **parcheador HTML sin conexión**. No s
 
 **Archivo requerido:** una ROM japonesa original, sin modificar, en formato NDS (128 MiB / 134.217.728 bytes), sin comprimir o dentro de un ZIP que contenga exactamente un archivo NDS. No se aceptan ROM previamente parcheadas, modificadas ni incompatibles.
 
+## Capturas de pantalla
+
+Capturas reales de la versión 0.7.1 ejecutada en melonDS 1.1, a resolución nativa de Nintendo DS.
+
+| Inglés | Español latinoamericano |
+| --- | --- |
+| ![Menú EN](screenshots/white-menu-en.png) | ![Menú ES](screenshots/white-menu-es.png) |
+| ![Selección de protagonista EN](screenshots/white-select-en.png) | ![Selección de protagonista ES](screenshots/white-select-es.png) |
+| ![Diálogo de historia EN](screenshots/white-story-en.png) | ![Diálogo de historia ES](screenshots/white-story-es.png) |
+| ![Exploración EN](screenshots/white-explore-en.png) | ![Exploración ES](screenshots/white-explore-es.png) |
+
 ## Qué incluye
 
 - Traducciones al inglés y al español latinoamericano de historia principal, eventos opcionales, conversaciones, escenas de reclutamiento y diálogos de combate.

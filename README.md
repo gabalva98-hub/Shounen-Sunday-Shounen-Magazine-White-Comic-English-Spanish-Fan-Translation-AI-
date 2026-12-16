@@ -20,6 +20,17 @@ The translation is distributed through an **offline HTML patcher**. The game is 
 
 **Required file:** an original, unmodified Japanese ROM in NDS format (128 MiB / 134,217,728 bytes), either uncompressed or inside a ZIP archive containing exactly one NDS file. Previously patched or modified ROMs and unsupported dumps are not accepted.
 
+## Screenshots
+
+Actual screenshots of version 0.7.1 running in melonDS 1.1, at native Nintendo DS resolution.
+
+| English | Latin American Spanish |
+| --- | --- |
+| ![Title menu EN](screenshots/white-menu-en.png) | ![Title menu ES](screenshots/white-menu-es.png) |
+| ![Protagonist selection EN](screenshots/white-select-en.png) | ![Protagonist selection ES](screenshots/white-select-es.png) |
+| ![Story dialogue EN](screenshots/white-story-en.png) | ![Story dialogue ES](screenshots/white-story-es.png) |
+| ![Exploration EN](screenshots/white-explore-en.png) | ![Exploration ES](screenshots/white-explore-es.png) |
+
 ## What's included
 
 - English and Latin American Spanish translations of the main story, optional events, character conversations, recruitment scenes, and battle dialogue.
